@@ -6,7 +6,7 @@ Descripción del proyecto:
 En este proyecto tuve la idea de desarrollar un sistema de gestión y alquiler de cabañas para el complejo turístico Cabañas Anda Collo, ubicado en Pehuen Co.
 El objetivo es facilitar la administración y organización de los alquileres, permitiendo gestionar las cabañas, los clientes, las reservas, los pagos y sus respectivos comprobantes.
 El sistema cuenta con dos tipos de usuarios: clientes y encargada. Los clientes pueden registrarse, consultar la disponibilidad de las cabañas, realizar reservas y consultar sus pagos. Por otro lado,
-la encargada puede administrar toda la información desde el sistema.
+la encargada puede administrar toda la información desde el sistema. Este proyecto fue realizado aplicando conocimientos de las materias Modelos y Sistemas, Proyecto, Diseño e Implementaciones y Base de Datos.
 
 Tecnologías utilizadas:
 Frontend: HTML, CSS y JavaScript.
